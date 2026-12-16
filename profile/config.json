@@ -1,0 +1,51 @@
+{
+  "username": "Moizkh3",
+  "name": "MOIZ",
+  "role": "Software engineer, from idea to production",
+  "location": "Karachi, Pakistan",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": { "x": 0.09, "y": 0.04, "size": 0.82 },
+    "backgroundTolerance": 48
+  },
+  "about": [
+    { "message": "work: Assistant Academic Manager at Saylani IT", "date": "Jul 2026 - now" },
+    { "message": "ship: Full Stack Developer at Saylani IT", "date": "Feb - May 2026" },
+    { "message": "ship: Front-End Developer at Developers Hub", "date": "Mar - Aug 2025" },
+    { "message": "init: BS Software Engineering at SMIU + SkillMate", "date": "2020 - 2024" }
+  ],
+  "stack": [
+    { "name": "HTML", "icon": "html5" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C#", "icon": "code" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Shopify", "icon": "shopify" },
+    { "name": "Cursor", "icon": "cursor" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Framer", "icon": "framer" }
+  ],
+  "projects": [
+    { "name": "AI Kanban Board", "link": "https://ai-kanban-board-fe.vercel.app/", "description": "Real-time Kanban workspace with AI backlogs, subtasks and sprint summaries.", "language": "React", "tags": ["Node.js", "Postgres", "Gemini"] },
+    { "name": "Khatri Type", "link": "https://khatri-type.vercel.app/", "description": "Typing app with multiplayer races, analytics, leaderboards and clans.", "language": "Full stack", "tags": ["realtime", "multiplayer"] },
+    { "name": "AI Expense Tracker", "link": "https://kh3-exp-tracker.vercel.app/", "description": "Track income, budgets and savings, with monthly insights from Gemini.", "language": "React", "tags": ["Tailwind", "Postgres", "Gemini"] },
+    { "name": "SkillMate", "link": "https://skill-mate-phi.vercel.app/", "description": "Peer-to-peer skill sharing with credits or direct skill-for-skill trades.", "language": "TypeScript", "tags": ["React", "Supabase", "Vite"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://moizkh3-five.vercel.app/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/Moizkh3" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/moiz-khatri-52334b276" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:khatrimoiz86@gmail.com" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
